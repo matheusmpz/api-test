@@ -13,7 +13,7 @@ import (
 func Connect() *sql.DB {
     err := godotenv.Load()
     if err != nil {
-        log.Println("Aviso: arquivo .env não encontrado")
+        log.Println("Aviso: arquivo .env não configurado")
     }
 
     connStr := fmt.Sprintf(

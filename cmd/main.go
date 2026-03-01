@@ -17,7 +17,7 @@ func main() {
     router.Use(cors.Default())
 
     router.GET("/ping", func(ctx *gin.Context) {
-        ctx.JSON(200, gin.H{"message": "funcionou"})
+        ctx.JSON(200, gin.H{"message": "pong"})
     })
 
     router.POST("/login", userCtrl.Login)
